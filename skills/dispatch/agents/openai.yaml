@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dispatch"
+  short_description: "Route prompts to one agent or a planned team"
+  default_prompt: "Use $dispatch to route my prompts in this session."
+
+policy:
+  allow_implicit_invocation: false

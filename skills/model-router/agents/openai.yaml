@@ -1,0 +1,7 @@
+interface:
+  display_name: "Model router"
+  short_description: "Send each prompt to the right GPT model and effort"
+  default_prompt: "Use $model-router to route my prompts in this session."
+
+policy:
+  allow_implicit_invocation: false
